@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Hung 👋
 
-<!--
-**hungto-robotics/hungto-robotics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a first-year university student interested in robotics and autonomous systems.
 
-Here are some ideas to get you started:
+Currently I am learning:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ROS (Robot Operating System)
+- Linux
+- C++
+- Robotics fundamentals
+
+## Current Project
+🚗 ROS Rover Robot
+
+A small robotics project where I build and program a rover robot using ROS.
+
+## Goals
+My goal is to become a robotics engineer and contribute to open-source robotics projects.
