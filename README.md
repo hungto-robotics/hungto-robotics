@@ -1,6 +1,6 @@
 # Hi, I'm Hung 👋
 
-I am a first-year university student interested in robotics and autonomous systems.
+I am a second-year university student interested in robotics and autonomous systems.
 
 Currently I am learning:
 
